@@ -1,0 +1,6 @@
+{
+  "name": "SERA AI",
+  "description": "From imagination to construction. Ethiopian AI assistant for architecture, carpentry, furniture design, and construction in Amharic and English.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,190 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: "Outfit", "Noto Sans Ethiopic", system-ui, sans-serif;
+    --font-sans: "Plus Jakarta Sans", "Noto Sans Ethiopic", system-ui, -apple-system, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  code, pre, .font-mono, table td, table th {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Clean Markdown Typography inside SERA AI responses */
+.sera-prose {
+  font-size: 0.96875rem; /* 15.5px */
+  line-height: 1.68;
+  color: #1e293b;
+  overflow-wrap: anywhere;
+}
+
+.sera-prose > *:first-child {
+  margin-top: 0;
+}
+
+.sera-prose > *:last-child {
+  margin-bottom: 0;
+}
+
+.sera-prose h1,
+.sera-prose h2,
+.sera-prose h3,
+.sera-prose h4 {
+  font-family: var(--font-display);
+  color: #0f172a;
+  font-weight: 600;
+  line-height: 1.3;
+  margin-top: 1.35em;
+  margin-bottom: 0.55em;
+  text-wrap: balance;
+}
+
+.sera-prose h1 { font-size: 1.35rem; }
+.sera-prose h2 { font-size: 1.15rem; }
+.sera-prose h3 { font-size: 1.02rem; }
+.sera-prose h4 { font-size: 0.95rem; }
+
+.sera-prose p {
+  margin-top: 0.65em;
+  margin-bottom: 0.65em;
+}
+
+.sera-prose ul,
+.sera-prose ol {
+  margin-top: 0.6em;
+  margin-bottom: 0.85em;
+  padding-left: 1.45em;
+}
+
+.sera-prose ul {
+  list-style-type: disc;
+}
+
+.sera-prose ol {
+  list-style-type: decimal;
+}
+
+.sera-prose li {
+  margin-top: 0.3em;
+  margin-bottom: 0.3em;
+}
+
+.sera-prose li > ul,
+.sera-prose li > ol {
+  margin-top: 0.25em;
+  margin-bottom: 0.25em;
+}
+
+.sera-prose strong {
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.sera-prose hr {
+  border: 0;
+  border-top: 1px solid #e2e8f0;
+  margin: 1.25em 0;
+}
+
+/* Note: subtle all-around hairline box for callouts/blockquotes (avoiding thick left accent bars) */
+.sera-prose blockquote {
+  margin: 0.9em 0;
+  padding: 0.75rem 1rem;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.625rem;
+  color: #334155;
+}
+
+.sera-prose blockquote p {
+  margin: 0.25em 0;
+}
+
+.sera-prose code {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  background-color: #f1f5f9;
+  color: #0f172a;
+  padding: 0.15em 0.38em;
+  border-radius: 0.3rem;
+}
+
+.sera-prose pre {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  line-height: 1.55;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.625rem;
+  padding: 0.85rem 1rem;
+  overflow-x: auto;
+  margin: 0.9em 0;
+}
+
+.sera-prose pre code {
+  background: transparent;
+  padding: 0;
+}
+
+.sera-prose a {
+  color: #0f766e;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.sera-prose .table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 1em 0;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.625rem;
+  background-color: #ffffff;
+}
+
+.sera-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+  text-align: left;
+}
+
+.sera-prose thead th {
+  background-color: #f8fafc;
+  color: #0f172a;
+  font-weight: 600;
+  padding: 0.625rem 0.875rem;
+  border-bottom: 1px solid #e2e8f0;
+  white-space: nowrap;
+}
+
+.sera-prose tbody td {
+  padding: 0.6rem 0.875rem;
+  border-bottom: 1px solid #f1f5f9;
+  color: #334155;
+  vertical-align: top;
+}
+
+.sera-prose tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.sera-prose tbody tr:hover td {
+  background-color: #f8fafc;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
